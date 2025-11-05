@@ -1,0 +1,81 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
+:root {
+  --ui-scale: 1;
+  --bg-muted: #2b2f31;
+  --accent: #6f8f66;
+  --accent-light: #9ebd8a;
+  --text-primary: #f0f0e6;
+  --text-muted: #cfd2cc;
+  --hud-bg: rgba(24, 27, 30, 0.65);
+}
+
+html,
+body,
+#__next {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  width: 100%;
+  font-family: "Press Start 2P", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background-color: #1a1d1e;
+  color: var(--text-primary);
+}
+
+* {
+  box-sizing: border-box;
+  image-rendering: pixelated;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+.screen {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #171a1c;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.overlay-content {
+  pointer-events: auto;
+}
+
+.pixel-panel {
+  background: var(--hud-bg);
+  border: 4px solid #000;
+  box-shadow:
+    inset -4px -4px 0 #111,
+    inset 4px 4px 0 #444;
+  padding: 16px;
+}
+
+.pixel-button {
+  background-color: var(--accent);
+  border: 4px solid #000;
+  color: var(--text-primary);
+  padding: 8px 12px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.pixel-button:hover {
+  filter: brightness(1.2);
+}
+
+.hud-text {
+  text-shadow: 2px 2px #000;
+}
